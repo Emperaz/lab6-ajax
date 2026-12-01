@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Лабораторная 6 — Задание 1 (AJAX Search)</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Подключаем библиотеку jQuery согласно теме 7.1/7.2 -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+
+<header class="nav-header">
+    <a href="search.html" class="active">1. Поиск (Макет 1)</a>
+    <a href="news.html">2. Новости (Макет 2)</a>
+    <a href="schedule.html">3. Расписание (Макет 3)</a>
+</header>
+
+<!-- Внешняя подложка (Изображение №1) -->
+<div class="device-frame">
+    <!-- Поле ввода AJAX Search и коричневая кнопка с лупой -->
+    <div class="search-bar-wrap">
+        <input type="text" id="ajax-search-input" class="search-input" placeholder="AJAX Search">
+        <button type="button" id="ajax-search-btn" class="search-btn" title="Искать">🔍</button>
+    </div>
+
+    <!-- Дополнительное задание: Сортировка -->
+    <div class="controls-row">
+        <span>Сортировка:</span>
+        <select id="sort-select" style="padding: 2px 8px;">
+            <option value="none">По умолчанию</option>
+            <option value="asc">По алфавиту (А-Я / A-Z)</option>
+            <option value="desc">В обратном порядке (Я-А / Z-A)</option>
+        </select>
+    </div>
+
+    <!-- Таблица результатов (Table Results) -->
+    <div class="results-box">
+        <div class="results-header">Table Results</div>
+        <ul id="results-list" class="results-list">
+            <!-- Сюда вставляются результаты по 10 единиц -->
+        </ul>
+    </div>
+
+    <!-- Кнопка ленивой дозагрузки оставшихся данных -->
+    <button type="button" id="load-more-btn" class="lazy-btn" style="display: none;">Загрузить ещё (+10)</button>
+</div>
+
+<script src="js/search.js"></script>
+</body>
+</html>

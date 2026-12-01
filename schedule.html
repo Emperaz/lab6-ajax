@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Лабораторная 6 — Усложненное задание (Расписание)</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+
+<header class="nav-header">
+    <a href="search.html">1. Поиск (Макет 1)</a>
+    <a href="news.html">2. Новости (Макет 2)</a>
+    <a href="schedule.html" class="active">3. Расписание (Макет 3)</a>
+</header>
+
+<!-- Внешняя подложка (Изображение №3) -->
+<div class="device-frame" style="padding: 30px 25px;">
+
+    <!-- Верхние плашки: Расписание | Дата | Неделя -->
+    <div class="schedule-top-tabs">
+        <div class="tab-brown">
+            <span>💾</span>
+            <span>Расписание</span>
+        </div>
+        <div class="tab-green" id="current-date-tab">02.03.2026</div>
+        <div class="tab-yellow" id="current-week-tab" title="Порядковый номер недели: 27">Нижняя неделя</div>
+    </div>
+
+    <!-- Синяя панель фильтров -->
+    <div class="schedule-filter-panel">
+        <div class="search-pair-row">
+            <input type="text" id="subject-search-input" class="subject-input" placeholder="Поиск предмета">
+            <button type="button" id="subject-search-btn" class="schedule-search-btn">🔍</button>
+        </div>
+        <div class="selects-row">
+            <select id="course-select" class="sched-select">
+                <option value="1">1 курс</option>
+                <option value="2">2 курс</option>
+                <option value="3">3 курс</option>
+                <option value="4">4 курс</option>
+            </select>
+            <select id="group-select" class="sched-select">
+                <option value="ИВТ-1" selected>ИВТ-1</option>
+                <option value="ИВТ-2">ИВТ-2</option>
+                <option value="ИВТ-3">ИВТ-3</option>
+            </select>
+            <select id="day-select" class="sched-select">
+                <option value="all">Все дни</option>
+                <option value="Понедельник">Понедельник</option>
+                <option value="Вторник">Вторник</option>
+                <option value="Среда">Среда</option>
+                <option value="Четверг">Четверг</option>
+                <option value="Пятница">Пятница</option>
+            </select>
+        </div>
+    </div>
+
+    <!-- Белая плашка со списком занятий -->
+    <div class="white-canvas" style="min-height: auto; padding: 20px 15px;">
+        <div id="schedule-container" class="schedule-cards-list">
+            <!-- Карточки расписания -->
+        </div>
+    </div>
+</div>
+
+<script src="js/schedule.js"></script>
+</body>
+</html>

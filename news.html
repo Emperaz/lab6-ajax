@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Лабораторная 6 — Задание 2 (NEWS Page)</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+
+<header class="nav-header">
+    <a href="search.html">1. Поиск (Макет 1)</a>
+    <a href="news.html" class="active">2. Новости (Макет 2)</a>
+    <a href="schedule.html">3. Расписание (Макет 3)</a>
+</header>
+
+<!-- Внешняя подложка (Изображение №2) -->
+<div class="device-frame">
+    <h1 class="news-page-title">NEWS</h1>
+
+    <!-- Поле поиска по новостям -->
+    <div style="margin-bottom: 20px; display: flex; gap: 10px;">
+        <input type="text" id="news-search-input" class="search-input" placeholder="Поиск по тексту новостей..." style="height: 38px; font-size: 0.95rem;">
+    </div>
+
+    <!-- Контейнер для 5 новостей -->
+    <div id="news-list" class="news-container">
+        <!-- Новости подгружаются по AJAX -->
+    </div>
+
+    <!-- Пагинация: Prev 1 2 3 4 5 Next -->
+    <div id="pagination-controls" class="pagination-bar">
+        <!-- Кнопки пагинации генерируются динамически -->
+    </div>
+</div>
+
+<!-- Модальное окно для расширенного текста новости -->
+<div id="news-modal" class="modal-overlay">
+    <div class="modal-dialog">
+        <div class="modal-header-bar">
+            <span id="modal-title" style="font-weight: bold; font-size: 1.1rem;">Заголовок новости</span>
+            <button type="button" id="modal-close-x" class="modal-close-btn">&times;</button>
+        </div>
+        <div class="modal-inner-body">
+            <p style="font-size: 0.85rem; color: #888; margin-bottom: 10px;" id="modal-date"></p>
+            <div id="modal-full-text">Загрузка полного текста...</div>
+        </div>
+    </div>
+</div>
+
+<script src="js/news.js"></script>
+</body>
+</html>
